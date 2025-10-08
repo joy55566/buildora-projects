@@ -4,6 +4,7 @@ import { createBrowserRouter } from "react-router";
 import Root from '../pages/Root/Root';
 import ErrorPage from '../pages/ErrorPage/ErrorPage';
 import Home from '../components/Home/Home';
+import AllApps from '../components/AllApps/AllApps';
 
 export const router = createBrowserRouter([
   {
@@ -13,8 +14,14 @@ export const router = createBrowserRouter([
     children:[
         {
             index:true,
+            loader:()=>fetch('TradingApps.json'),
             path:"/",
             Component:Home,
+        },
+        {
+          path:"allApps",
+          loader:()=>fetch('AllApps.json'),
+          Component:AllApps
         }
     ]
   },

@@ -1,0 +1,507 @@
+[
+  
+   {
+    "image": "https://img.icons8.com/?size=100&id=32323&format=png&color=000000",
+    "title": "Instagram",
+    "companyName": "Meta Platforms Inc.",
+    "id": 1,
+    "description": "A popular social media platform for sharing photos, videos, and connecting with friends and creators worldwide.",
+    "size": 110,
+    "reviews": 127000000,
+    "ratingAvg": 4.4,
+    "downloads": "5B",
+    "ratings": [
+      { "name": "1 star", "count": 6300000 },
+      { "name": "2 star", "count": 4200000 },
+      { "name": "3 star", "count": 9600000 },
+      { "name": "4 star", "count": 27800000 },
+      { "name": "5 star", "count": 80800000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=16713&format=png&color=000000",
+    "title": "WhatsApp",
+    "companyName": "Meta Platforms Inc.",
+    "id": 2,
+    "description": "Fast, simple, and secure messaging app used by billions for chatting, voice, and video calls.",
+    "size": 85,
+    "reviews": 176000000,
+    "ratingAvg": 4.5,
+    "downloads": "10B",
+    "ratings": [
+      { "name": "1 star", "count": 8100000 },
+      { "name": "2 star", "count": 5000000 },
+      { "name": "3 star", "count": 9700000 },
+      { "name": "4 star", "count": 34500000 },
+      { "name": "5 star", "count": 118000000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=G9XXzb9XaEKX&format=png&color=000000",
+    "title": "Spotify",
+    "companyName": "Spotify AB",
+    "id": 3,
+    "description": "Stream millions of songs and podcasts from artists all around the world with personalized playlists.",
+    "size": 90,
+    "reviews": 27800000,
+    "ratingAvg": 4.5,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 950000 },
+      { "name": "2 star", "count": 830000 },
+      { "name": "3 star", "count": 1600000 },
+      { "name": "4 star", "count": 4800000 },
+      { "name": "5 star", "count": 19600000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=19318&format=png&color=000000",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "id": 4,
+    "description": "The world’s largest video-sharing platform where users can upload, watch, and interact with content creators.",
+    "size": 120,
+    "reviews": 145000000,
+    "ratingAvg": 4.3,
+    "downloads": "10B",
+    "ratings": [
+      { "name": "1 star", "count": 9000000 },
+      { "name": "2 star", "count": 7200000 },
+      { "name": "3 star", "count": 11000000 },
+      { "name": "4 star", "count": 30500000 },
+      { "name": "5 star", "count": 88500000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=118638&format=png&color=000000",
+    "title": "TikTok",
+    "companyName": "ByteDance Ltd.",
+    "id": 5,
+    "description": "A short-form video platform that allows users to create, watch, and share fun and engaging videos.",
+    "size": 95,
+    "reviews": 112000000,
+    "ratingAvg": 4.6,
+    "downloads": "5B",
+    "ratings": [
+      { "name": "1 star", "count": 4800000 },
+      { "name": "2 star", "count": 3700000 },
+      { "name": "3 star", "count": 9200000 },
+      { "name": "4 star", "count": 25500000 },
+      { "name": "5 star", "count": 71700000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=67599&format=png&color=000000",
+    "title": "Snapchat",
+    "companyName": "Snap Inc.",
+    "id": 6,
+    "description": "A fun messaging app that lets you share photos and videos that disappear after being viewed.",
+    "size": 80,
+    "reviews": 102000000,
+    "ratingAvg": 4.2,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 7100000 },
+      { "name": "2 star", "count": 5200000 },
+      { "name": "3 star", "count": 9700000 },
+      { "name": "4 star", "count": 28500000 },
+      { "name": "5 star", "count": 52500000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=k4jADXhS5U1t&format=png&color=000000",
+    "title": "Telegram",
+    "companyName": "Telegram FZ-LLC",
+    "id": 7,
+    "description": "A secure and cloud-based messaging app offering speed, privacy, and large group communication features.",
+    "size": 68,
+    "reviews": 9600000,
+    "ratingAvg": 4.7,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 410000 },
+      { "name": "3 star", "count": 800000 },
+      { "name": "4 star", "count": 2100000 },
+      { "name": "5 star", "count": 6080000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=20519&format=png&color=000000",
+    "title": "Netflix",
+    "companyName": "Netflix Inc.",
+    "id": 8,
+    "description": "Watch award-winning series, movies, and documentaries from all around the world, anytime, anywhere.",
+    "size": 120,
+    "reviews": 42000000,
+    "ratingAvg": 4.5,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 1900000 },
+      { "name": "2 star", "count": 1600000 },
+      { "name": "3 star", "count": 2900000 },
+      { "name": "4 star", "count": 8900000 },
+      { "name": "5 star", "count": 26600000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=118562&format=png&color=000000",
+    "title": "Facebook",
+    "companyName": "Meta Platforms Inc.",
+    "id": 9,
+    "description": "Stay connected with friends and family, share memories, and join communities that matter to you.",
+    "size": 120,
+    "reviews": 200000000,
+    "ratingAvg": 4.3,
+    "downloads": "10B",
+    "ratings": [
+      { "name": "1 star", "count": 9500000 },
+      { "name": "2 star", "count": 8000000 },
+      { "name": "3 star", "count": 15000000 },
+      { "name": "4 star", "count": 35000000 },
+      { "name": "5 star", "count": 132000000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=5MQ0gPAYYx7a&format=png&color=000000",
+    "title": "Twitter",
+    "companyName": "X Corp.",
+    "id": 10,
+    "description": "Join the conversation with breaking news, trends, and communities in real-time.",
+    "size": 75,
+    "reviews": 62000000,
+    "ratingAvg": 4.1,
+    "downloads": "5B",
+    "ratings": [
+      { "name": "1 star", "count": 3800000 },
+      { "name": "2 star", "count": 2900000 },
+      { "name": "3 star", "count": 5200000 },
+      { "name": "4 star", "count": 14100000 },
+      { "name": "5 star", "count": 41000000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=7csVZvHoQrLW&format=png&color=000000",
+    "title": "Zoom",
+    "companyName": "Zoom Video Communications",
+    "id": 11,
+    "description": "Video conferencing app for meetings, webinars, and online collaboration.",
+    "size": 110,
+    "reviews": 32000000,
+    "ratingAvg": 4.5,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 1200000 },
+      { "name": "2 star", "count": 800000 },
+      { "name": "3 star", "count": 1500000 },
+      { "name": "4 star", "count": 5300000 },
+      { "name": "5 star", "count": 23400000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=63676&format=png&color=000000",
+    "title": "Pinterest",
+    "companyName": "Pinterest Inc.",
+    "id": 12,
+    "description": "Discover inspiration for fashion, recipes, home decor, and creative projects from around the world.",
+    "size": 85,
+    "reviews": 21000000,
+    "ratingAvg": 4.6,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": 600000 },
+      { "name": "2 star", "count": 490000 },
+      { "name": "3 star", "count": 870000 },
+      { "name": "4 star", "count": 2600000 },
+      { "name": "5 star", "count": 16300000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=P7UIlhbpWzZm&format=png&color=000000",
+    "title": "Gmail",
+    "companyName": "Google LLC",
+    "id": 13,
+    "description": "Secure, smart, and easy-to-use email service by Google with integrated productivity tools.",
+    "size": 90,
+    "reviews": 110000000,
+    "ratingAvg": 4.5,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 5000000 },
+      { "name": "2 star", "count": 4000000 },
+      { "name": "3 star", "count": 9000000 },
+      { "name": "4 star", "count": 28500000 },
+      { "name": "5 star", "count": 64000000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=cu9Sn3Hvn35s&format=png&color=000000",
+    "title": "Google Maps",
+    "companyName": "Google LLC",
+    "id": 14,
+    "description": "Navigate, explore, and discover places with accurate maps and real-time traffic updates.",
+    "size": 130,
+    "reviews": 93000000,
+    "ratingAvg": 4.6,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": 3200000 },
+      { "name": "2 star", "count": 2800000 },
+      { "name": "3 star", "count": 5600000 },
+      { "name": "4 star", "count": 19400000 },
+      { "name": "5 star", "count": 62100000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=aDf8pyte5hPA&format=png&color=000000",
+    "title": "Uber",
+    "companyName": "Uber Technologies Inc.",
+    "id": 15,
+    "description": "Book rides, share trips, and move anywhere conveniently and safely.",
+    "size": 100,
+    "reviews": 65000000,
+    "ratingAvg": 4.4,
+    "downloads": "100M",
+    "ratings": [
+      { "name": "1 star", "count": 3000000 },
+      { "name": "2 star", "count": 2400000 },
+      { "name": "3 star", "count": 4400000 },
+      { "name": "4 star", "count": 13400000 },
+      { "name": "5 star", "count": 41800000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=30888&format=png&color=000000",
+    "title": "Discord",
+    "companyName": "Discord Inc.",
+    "id": 16,
+    "description": "Chat, call, and build communities with friends, gamers, and interest groups.",
+    "size": 85,
+    "reviews": 23000000,
+    "ratingAvg": 4.7,
+    "downloads": "400M",
+    "ratings": [
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 390000 },
+      { "name": "3 star", "count": 700000 },
+      { "name": "4 star", "count": 2100000 },
+      { "name": "5 star", "count": 19500000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=kshUdu5u4FCX&format=png&color=000000",
+    "title": "Reddit",
+    "companyName": "Reddit Inc.",
+    "id": 17,
+    "description": "Join millions of people in communities that share your interests, memes, and discussions.",
+    "size": 70,
+    "reviews": 18000000,
+    "ratingAvg": 4.5,
+    "downloads": "450M",
+    "ratings": [
+      { "name": "1 star", "count": 500000 },
+      { "name": "2 star", "count": 430000 },
+      { "name": "3 star", "count": 820000 },
+      { "name": "4 star", "count": 2500000 },
+      { "name": "5 star", "count": 13600000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=8808&format=png&color=000000",
+    "title": "LinkedIn",
+    "companyName": "Microsoft Corp.",
+    "id": 18,
+    "description": "A professional networking platform for career growth, job searching, and industry connections.",
+    "size": 95,
+    "reviews": 38000000,
+    "ratingAvg": 4.4,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 1100000 },
+      { "name": "2 star", "count": 1000000 },
+      { "name": "3 star", "count": 1800000 },
+      { "name": "4 star", "count": 5800000 },
+      { "name": "5 star", "count": 28300000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=qkqX9kwk5D0_&format=png&color=000000",
+    "title": "Amazon",
+    "companyName": "Amazon Mobile LLC",
+    "id": 19,
+    "description": "Shop millions of products with fast delivery and secure payment options worldwide.",
+    "size": 130,
+    "reviews": 95000000,
+    "ratingAvg": 4.4,
+    "downloads": "5B",
+    "ratings": [
+      { "name": "1 star", "count": 3200000 },
+      { "name": "2 star", "count": 2700000 },
+      { "name": "3 star", "count": 4900000 },
+      { "name": "4 star", "count": 14500000 },
+      { "name": "5 star", "count": 69600000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=ya4CrqO7PgnY&format=png&color=000000",
+    "title": "Google Drive",
+    "companyName": "Google LLC",
+    "id": 20,
+    "description": "Store, share, and access your files securely in the cloud with Google Drive.",
+    "size": 90,
+    "reviews": 78000000,
+    "ratingAvg": 4.6,
+    "downloads": "10B",
+    "ratings": [
+      { "name": "1 star", "count": 2400000 },
+      { "name": "2 star", "count": 1900000 },
+      { "name": "3 star", "count": 4300000 },
+      { "name": "4 star", "count": 18500000 },
+      { "name": "5 star", "count": 49300000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=undefined&format=png&color=000000",
+    "title": "Adobe Lightroom",
+    "companyName": "Adobe Inc.",
+    "id": 29,
+    "description": "Edit photos with professional-grade tools and presets to enhance your photography.",
+    "size": 115,
+    "reviews": 9500000,
+    "ratingAvg": 4.7,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": 600000 },
+      { "name": "2 star", "count": 700000 },
+      { "name": "3 star", "count": 1200000 },
+      { "name": "4 star", "count": 3200000 },
+      { "name": "5 star", "count": 4300000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=zSkarHUTjU4C&format=png&color=000000",
+    "title": "Airbnb",
+    "companyName": "Airbnb Inc.",
+    "id": 30,
+    "description": "Find unique places to stay, local experiences, and travel adventures worldwide.",
+    "size": 95,
+    "reviews": 12000000,
+    "ratingAvg": 4.6,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": 500000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 900000 },
+      { "name": "4 star", "count": 3300000 },
+      { "name": "5 star", "count": 7000000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=QQdL2kUpiibp&format=png&color=000000",
+    "title": "Microsoft Teams",
+    "companyName": "Microsoft Corp.",
+    "id": 31,
+    "description": "Chat, meet, call, and collaborate with your team in one secure workspace.",
+    "size": 120,
+    "reviews": 17000000,
+    "ratingAvg": 4.4,
+    "downloads": "1000M",
+    "ratings": [
+      { "name": "1 star", "count": 800000 },
+      { "name": "2 star", "count": 700000 },
+      { "name": "3 star", "count": 1400000 },
+      { "name": "4 star", "count": 4900000 },
+      { "name": "5 star", "count": 9500000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=13611&format=png&color=000000",
+    "title": "PayPal",
+    "companyName": "PayPal Inc.",
+    "id": 32,
+    "description": "Send and receive money securely, pay online, and manage your financial transactions easily.",
+    "size": 85,
+    "reviews": 16000000,
+    "ratingAvg": 4.5,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 600000 },
+      { "name": "2 star", "count": 500000 },
+      { "name": "3 star", "count": 1100000 },
+      { "name": "4 star", "count": 4200000 },
+      { "name": "5 star", "count": 9700000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=13657&format=png&color=000000",
+    "title": "Dropbox",
+    "companyName": "Dropbox Inc.",
+    "id": 33,
+    "description": "Store files in the cloud, access them anywhere, and share them easily with others.",
+    "size": 100,
+    "reviews": 9000000,
+    "ratingAvg": 4.4,
+    "downloads": "50M",
+    "ratings": [
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 350000 },
+      { "name": "3 star", "count": 700000 },
+      { "name": "4 star", "count": 2100000 },
+      { "name": "5 star", "count": 5400000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=34945&format=png&color=000000",
+    "title": "Shazam",
+    "companyName": "Apple Inc.",
+    "id": 34,
+    "description": "Identify songs instantly, discover music, and add tracks to your favorite playlists.",
+    "size": 70,
+    "reviews": 7000000,
+    "ratingAvg": 4.7,
+    "downloads": "600M",
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 180000 },
+      { "name": "3 star", "count": 400000 },
+      { "name": "4 star", "count": 1700000 },
+      { "name": "5 star", "count": 4800000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=30843&format=png&color=000000",
+    "title": "Google Photos",
+    "companyName": "Google LLC",
+    "id": 35,
+    "description": "Backup, organize, and share photos and videos with intelligent search and editing tools.",
+    "size": 105,
+    "reviews": 50000000,
+    "ratingAvg": 4.6,
+    "downloads": "10B",
+    "ratings": [
+      { "name": "1 star", "count": 1000000 },
+      { "name": "2 star", "count": 900000 },
+      { "name": "3 star", "count": 2000000 },
+      { "name": "4 star", "count": 14500000 },
+      { "name": "5 star", "count": 32900000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=uuuOuf9VD4sk&format=png&color=000000",
+    "title": "Coursera",
+    "companyName": "Coursera Inc.",
+    "id": 36,
+    "description": "Learn from top universities and companies online with thousands of courses and degrees.",
+    "size": 120,
+    "reviews": 12000000,
+    "ratingAvg": 4.7,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": 250000 },
+      { "name": "2 star", "count": 200000 },
+      { "name": "3 star", "count": 450000 },
+      { "name": "4 star", "count": 2900000 },
+      { "name": "5 star", "count": 8300000 }
+    ]
+  }
+]

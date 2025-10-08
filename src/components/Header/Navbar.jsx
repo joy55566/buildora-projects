@@ -1,10 +1,16 @@
 import React from 'react';
 import logoImg from '../../assets/logo.png';
+import { Link } from 'react-router';
+import { FaGithub } from "react-icons/fa6";
 
 const Navbar = () => {
     const links =<>
-        <li className='font-semibold'><a>Home</a></li>
-        <li className='font-semibold'><a>Apps</a></li>
+        <li className='font-semibold'>
+          <Link to="/">Home</Link>
+          </li>
+        <li className='font-semibold'>
+          <Link to="allApps">Apps</Link>
+          </li>
         <li className='font-semibold'><a>Installation</a></li>
     </>
     return (
@@ -20,7 +26,7 @@ const Navbar = () => {
         {links}
       </ul>
     </div>
-    <a className="btn-ghost text-xl flex justify-center items-center"><img className='w-[40px] h-[40px]' src={logoImg}></img> <span className="font-bold bg-[linear-gradient(125.07deg,_rgba(99,46,227,1),_rgba(159,98,242,1)_100%)] bg-clip-text text-transparent">HERO.IO</span></a>
+    <Link className="btn-ghost text-xl flex justify-center items-center" to="/"><img className='w-[40px] h-[40px]' src={logoImg}></img> <span className="font-bold bg-[linear-gradient(125.07deg,_rgba(99,46,227,1),_rgba(159,98,242,1)_100%)] bg-clip-text text-transparent">HERO.IO</span></Link>
   </div>
   <div className="navbar-center hidden lg:flex">
     <ul className="menu menu-horizontal px-1">
@@ -28,7 +34,7 @@ const Navbar = () => {
     </ul>
   </div>
   <div className="navbar-end">
-    <a className="btn bg-[linear-gradient(125.07deg,_rgba(99,46,227,1),_rgba(159,98,242,1)_100%)] border-0"><i className="fa-brands fa-github"></i>Contribute</a>
+    <a href='https://github.com/joy55566' className="btn bg-[linear-gradient(125.07deg,_rgba(99,46,227,1),_rgba(159,98,242,1)_100%)] border-0"><FaGithub />Contribute</a>
   </div>
 </div>
     );

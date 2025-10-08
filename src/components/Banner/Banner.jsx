@@ -21,12 +21,12 @@ const Banner = () => {
           ideas into digital experiences that truly make an impact.
         </p>
         <div className="flex gap-4 mb-6">
-          <button className="flex justify-center border px-2 border-dotted items-center">
+          <a href="https://play.google.com/store/games?hl=en" className="flex justify-center border px-2 border-dotted items-center">
             <img src={googlePlayImg}></img> Google Play
-          </button>
-          <button className="flex justify-center border px-3 border-dotted items-center">
+          </a>
+          <a href="https://www.apple.com/app-store/" className="flex justify-center border px-3 border-dotted items-center">
             <img src={appStoreImg}></img> App Store
-          </button>
+          </a>
         </div>
       </div>
       <div>
@@ -36,7 +36,7 @@ const Banner = () => {
         <h2 className="text-white text-4xl mb-5 font-bold">
           Trusted by Millions, Built for You
         </h2>
-        <div className="flex items-center lg:gap-32 gap-8 justify-center text-white mt-2">
+        <div className="flex lg:flex-row flex-col items-center lg:gap-32 gap-8 justify-center text-white mt-2">
           <div className="flex flex-col gap-2 text-[14px] text-[#FFFFFF80]">
             <p>Total Downloads</p>
             <h1 className="text-5xl font-bold text-white">29.6M</h1>

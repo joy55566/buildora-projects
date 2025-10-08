@@ -1,0 +1,146 @@
+[
+  {
+    "image": "https://img.icons8.com/?size=100&id=32323&format=png&color=000000",
+    "title": "Instagram",
+    "companyName": "Meta Platforms Inc.",
+    "id": 1,
+    "description": "A popular social media platform for sharing photos, videos, and connecting with friends and creators worldwide.",
+    "size": 110,
+    "reviews": 127000000,
+    "ratingAvg": 4.4,
+    "downloads": "5B",
+    "ratings": [
+      { "name": "1 star", "count": 6300000 },
+      { "name": "2 star", "count": 4200000 },
+      { "name": "3 star", "count": 9600000 },
+      { "name": "4 star", "count": 27800000 },
+      { "name": "5 star", "count": 80800000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=16713&format=png&color=000000",
+    "title": "WhatsApp",
+    "companyName": "Meta Platforms Inc.",
+    "id": 2,
+    "description": "Fast, simple, and secure messaging app used by billions for chatting, voice, and video calls.",
+    "size": 85,
+    "reviews": 176000000,
+    "ratingAvg": 4.5,
+    "downloads": "10B",
+    "ratings": [
+      { "name": "1 star", "count": 8100000 },
+      { "name": "2 star", "count": 5000000 },
+      { "name": "3 star", "count": 9700000 },
+      { "name": "4 star", "count": 34500000 },
+      { "name": "5 star", "count": 118000000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=G9XXzb9XaEKX&format=png&color=000000",
+    "title": "Spotify",
+    "companyName": "Spotify AB",
+    "id": 3,
+    "description": "Stream millions of songs and podcasts from artists all around the world with personalized playlists.",
+    "size": 90,
+    "reviews": 27800000,
+    "ratingAvg": 4.5,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 950000 },
+      { "name": "2 star", "count": 830000 },
+      { "name": "3 star", "count": 1600000 },
+      { "name": "4 star", "count": 4800000 },
+      { "name": "5 star", "count": 19600000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=19318&format=png&color=000000",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "id": 4,
+    "description": "The world’s largest video-sharing platform where users can upload, watch, and interact with content creators.",
+    "size": 120,
+    "reviews": 145000000,
+    "ratingAvg": 4.3,
+    "downloads": "10B",
+    "ratings": [
+      { "name": "1 star", "count": 9000000 },
+      { "name": "2 star", "count": 7200000 },
+      { "name": "3 star", "count": 11000000 },
+      { "name": "4 star", "count": 30500000 },
+      { "name": "5 star", "count": 88500000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=118638&format=png&color=000000",
+    "title": "TikTok",
+    "companyName": "ByteDance Ltd.",
+    "id": 5,
+    "description": "A short-form video platform that allows users to create, watch, and share fun and engaging videos.",
+    "size": 95,
+    "reviews": 112000000,
+    "ratingAvg": 4.6,
+    "downloads": "5B",
+    "ratings": [
+      { "name": "1 star", "count": 4800000 },
+      { "name": "2 star", "count": 3700000 },
+      { "name": "3 star", "count": 9200000 },
+      { "name": "4 star", "count": 25500000 },
+      { "name": "5 star", "count": 71700000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=67599&format=png&color=000000",
+    "title": "Snapchat",
+    "companyName": "Snap Inc.",
+    "id": 6,
+    "description": "A fun messaging app that lets you share photos and videos that disappear after being viewed.",
+    "size": 80,
+    "reviews": 102000000,
+    "ratingAvg": 4.2,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 7100000 },
+      { "name": "2 star", "count": 5200000 },
+      { "name": "3 star", "count": 9700000 },
+      { "name": "4 star", "count": 28500000 },
+      { "name": "5 star", "count": 52500000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=k4jADXhS5U1t&format=png&color=000000",
+    "title": "Telegram",
+    "companyName": "Telegram FZ-LLC",
+    "id": 7,
+    "description": "A secure and cloud-based messaging app offering speed, privacy, and large group communication features.",
+    "size": 68,
+    "reviews": 9600000,
+    "ratingAvg": 4.7,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 410000 },
+      { "name": "3 star", "count": 800000 },
+      { "name": "4 star", "count": 2100000 },
+      { "name": "5 star", "count": 6080000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=20519&format=png&color=000000",
+    "title": "Netflix",
+    "companyName": "Netflix Inc.",
+    "id": 8,
+    "description": "Watch award-winning series, movies, and documentaries from all around the world, anytime, anywhere.",
+    "size": 120,
+    "reviews": 42000000,
+    "ratingAvg": 4.5,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 1900000 },
+      { "name": "2 star", "count": 1600000 },
+      { "name": "3 star", "count": 2900000 },
+      { "name": "4 star", "count": 8900000 },
+      { "name": "5 star", "count": 26600000 }
+    ]
+  }
+]
