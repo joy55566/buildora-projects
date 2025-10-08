@@ -20,7 +20,7 @@ const Navbar = () => {
         {links}
       </ul>
     </div>
-    <a className="btn btn-ghost text-xl"><img className='w-[40px] h-[40px]' src={logoImg}></img> <span className="font-bold bg-[linear-gradient(125.07deg,_rgba(99,46,227,1),_rgba(159,98,242,1)_100%)] bg-clip-text text-transparent">HERO.IO</span></a>
+    <a className="btn-ghost text-xl flex justify-center items-center"><img className='w-[40px] h-[40px]' src={logoImg}></img> <span className="font-bold bg-[linear-gradient(125.07deg,_rgba(99,46,227,1),_rgba(159,98,242,1)_100%)] bg-clip-text text-transparent">HERO.IO</span></a>
   </div>
   <div className="navbar-center hidden lg:flex">
     <ul className="menu menu-horizontal px-1">

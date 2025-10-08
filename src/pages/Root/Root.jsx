@@ -5,7 +5,7 @@ import Footer from '../../components/Footer/Footer';
 
 const Root = () => {
     return (
-        <div className='bg-white'>
+        <div className='bg-white inter'>
             <Navbar></Navbar>
             <Outlet></Outlet>
             <Footer></Footer>
