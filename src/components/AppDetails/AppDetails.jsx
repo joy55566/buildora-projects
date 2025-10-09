@@ -4,16 +4,20 @@ import starIcon from "../../assets/icon-ratings.png";
 import reviewIcon from "../../assets/icon-review.png";
 import { useLoaderData, useParams } from "react-router";
 import { ToastContainer, toast } from "react-toastify";
-import { BarChart, ResponsiveContainer, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Cell, ComposedChart, Area, Line, Legend } from "recharts";
+import { ResponsiveContainer, Bar, XAxis, YAxis, CartesianGrid, Tooltip,ComposedChart,Legend } from "recharts";
+import { AddToStoreLS } from "../Utilities/AddToLS";
 
 const AppDetails = () => {
+
   const { id } = useParams();
   const appId = parseInt(id);
   const data = useLoaderData();
   const [installed, setInstalled] = useState(false);
-  const handleInstall = () => {
+  const handleInstall = (id) => {
     setInstalled(true);
     toast("App Installed Successfully");
+    
+      AddToStoreLS(id)
   };
 
   const singleApp = data.find((app) => app.id === appId);
@@ -34,6 +38,7 @@ const AppDetails = () => {
     };
     return data;
   });
+
   return (
     <div className="main">
       <div className="flex text-black p-5 max-w-[1300px] justify-center lg:justify-start items-center my-16 flex-col lg:flex-row gap-7 mx-auto border-b border-[#00193161] shadow-lg">
@@ -69,7 +74,7 @@ const AppDetails = () => {
           </div>
           <div className="flex lg:justify-start justify-center items-center gap-5 mt-5">
             <button
-            onClick={handleInstall}
+            onClick={()=>handleInstall(id)}
             disabled={installed}
             className="bg-[#00D390] py-2 px-3 rounded-[6px]"
           >

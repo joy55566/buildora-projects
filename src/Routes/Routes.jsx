@@ -6,6 +6,7 @@ import ErrorPage from '../pages/ErrorPage/ErrorPage';
 import Home from '../components/Home/Home';
 import AllApps from '../components/AllApps/AllApps';
 import AppDetails from '../components/AppDetails/AppDetails';
+import InstalledApp from '../pages/InstalledApp/InstalledApp';
 
 export const router = createBrowserRouter([
   {
@@ -46,6 +47,17 @@ export const router = createBrowserRouter([
             return data;
           },
           Component:AllApps
+        },
+        {
+          path:"installation",
+          loader: async () => {
+            const [data] = await Promise.all([
+              fetch('/AllApps.json'),
+              new Promise(resolve => setTimeout(resolve, 200))
+            ]);
+            return data;
+          },
+          Component:InstalledApp
         }
     ]
   },

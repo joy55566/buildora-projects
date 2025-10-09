@@ -1,27 +1,34 @@
 import React from 'react';
 import logoImg from '../../assets/logo.png';
-import { Link, useNavigate } from 'react-router';
+import { Link, NavLink} from 'react-router';
 import { FaGithub } from "react-icons/fa6";
 
 const Navbar = () => {
-  const navigate = useNavigate();
-  const handleHomeClick = (e) => {
-    e.preventDefault();
-    navigate("/", { replace: false });
-  };
-  
-  const handleAppsClick = (e) => {
-    e.preventDefault();
-    navigate("/allApps", { replace: false });
-  };
     const links =<>
         <li className='font-semibold'>
-          <Link to="/">Home</Link>
+          <NavLink 
+            to="/" 
+            className={({ isActive }) => isActive ? "border-b-2 border-[#632ee3] pb-1" : ""}
+          >
+            Home
+          </NavLink>
           </li>
         <li className='font-semibold'>
-          <Link to="allApps">Apps</Link>
+          <NavLink 
+            to="/allApps" 
+            className={({ isActive }) => isActive ? "border-b-2 border-[#632ee3] pb-1" : ""}
+          >
+            Apps
+          </NavLink>
           </li>
-        <li className='font-semibold'><a>Installation</a></li>
+         <li className='font-semibold'>
+          <NavLink 
+            to="/installation" 
+            className={({ isActive }) => isActive ? "border-b-2 border-[#632ee3] pb-1" : ""}
+          >
+            Installation
+          </NavLink>
+          </li>
     </>
     return (
         <div className="navbar bg-white text-black max-w-[1400px] mx-auto shadow-sm">
@@ -36,7 +43,7 @@ const Navbar = () => {
         {links}
       </ul>
     </div>
-    <Link className="btn-ghost text-xl flex justify-center items-center" to="/"><img className='w-[40px] h-[40px]' src={logoImg}></img> <span className="font-bold bg-[linear-gradient(125.07deg,_rgba(99,46,227,1),_rgba(159,98,242,1)_100%)] bg-clip-text text-transparent">HERO.IO</span></Link>
+    <Link className="btn-ghost text-xl flex justify-center items-center" to="/"><img className='w-[40px] h-[40px]' src={logoImg}></img> <span className="font-bold bg-[linear-gradient(125.07deg,_rgba(99,46,227,1),_rgba(159,98,242,1)_100%)] bg-clip-text text-transparent">Buildora</span></Link>
   </div>
   <div className="navbar-center hidden lg:flex">
     <ul className="menu menu-horizontal px-1">

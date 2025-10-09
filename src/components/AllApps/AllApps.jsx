@@ -1,21 +1,23 @@
 import React, { useState, useEffect } from "react";
-import { useLoaderData, useLocation } from "react-router";
+import { Navigate, useLoaderData, useLocation } from "react-router";
 import App from "../App/App";
 import { IoSearchOutline } from "react-icons/io5";
 import { ClipLoader } from "react-spinners";
+import notFountImg from "../../assets/App-Error.png";
 
 const AllApps = () => {
+
   const allApps = useLoaderData();
   const location = useLocation();
   const [searchQuery, setSearchQuery] = useState("");
   const [filteredApps, setFilteredApps] = useState(allApps);
   const [isSearching, setIsSearching] = useState(false);
 
-   useEffect(() => {
+  useEffect(() => {
     setSearchQuery("");
     setFilteredApps(allApps);
     setIsSearching(false);
-  }, [location.key,allApps]);
+  }, [location.key, allApps]);
 
   useEffect(() => {
     if (searchQuery.trim() === "") {
@@ -32,6 +34,7 @@ const AllApps = () => {
       setFilteredApps(filtered);
       setIsSearching(false);
     }, 500);
+    
 
     return () => clearTimeout(timer);
   }, [searchQuery, allApps]);
@@ -39,6 +42,10 @@ const AllApps = () => {
   const handleSearchChange = (e) => {
     setSearchQuery(e.target.value);
   };
+  const [backHome,setBackHome]=useState(false);
+  if(backHome){
+    return <Navigate to="/"></Navigate>
+  }
 
   return (
     <div className=" gap-4 py-16 bg-[#d9d9d9]">
@@ -64,20 +71,31 @@ const AllApps = () => {
             />
           </div>
         </div>
-        
+
         {isSearching ? (
           <div className="flex justify-center items-center min-h-[400px]">
             <ClipLoader color="#9f62f2" size={60} />
-            </div>
+          </div>
         ) : (
           <div className="max-w-[1200px] lg:mx-auto grid lg:grid-cols-4 md:grid-cols-2 grid-cols-2 gap-5 p-2 mx-2">
             {Array.isArray(filteredApps) && filteredApps.length > 0 ? (
               filteredApps.map((app) => <App key={app.id} app={app}></App>)
             ) : (
-              <div className="col-span-full text-center py-16">
+              <div className="col-span-full text-black text-center py-16 flex flex-col justify-center items-center gap-5">
+                <img src={notFountImg} alt="" />
                 <p className="text-[#001931] text-2xl font-semibold">
-                  No apps found matching "{searchQuery}"
+                  Opps!! apps not found matching "{searchQuery}"
                 </p>
+                <p>
+                  The App you are requesting is not found on our system. please
+                  try another apps
+                </p>
+                <button
+                  onClick={() => setBackHome(true)}
+                  className="py-2 px-4 text-white rounded-[5px] bg-[linear-gradient(125.07deg,_rgba(99,46,227,1),_rgba(159,98,242,1)_100%)]"
+                >
+                  Go Back!
+                </button>
               </div>
             )}
           </div>
