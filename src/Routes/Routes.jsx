@@ -5,6 +5,7 @@ import Root from '../pages/Root/Root';
 import ErrorPage from '../pages/ErrorPage/ErrorPage';
 import Home from '../components/Home/Home';
 import AllApps from '../components/AllApps/AllApps';
+import AppDetails from '../components/AppDetails/AppDetails';
 
 export const router = createBrowserRouter([
   {
@@ -14,13 +15,36 @@ export const router = createBrowserRouter([
     children:[
         {
             index:true,
-            loader:()=>fetch('TradingApps.json'),
+             loader: async () => {
+              const [data] = await Promise.all([
+                fetch('/TradingApps.json'),
+                new Promise(resolve => setTimeout(resolve, 200))
+              ]);
+              return data;
+            },
             path:"/",
             Component:Home,
         },
         {
+          path:"/appDetails/:id",
+           loader: async () => {
+            const [data] = await Promise.all([
+              fetch('/AllApps.json'),
+              new Promise(resolve => setTimeout(resolve, 200))
+            ]);
+            return data;
+          },
+          Component:AppDetails
+        },
+        {
           path:"allApps",
-          loader:()=>fetch('AllApps.json'),
+          loader: async () => {
+            const [data] = await Promise.all([
+              fetch('/AllApps.json'),
+              new Promise(resolve => setTimeout(resolve, 200))
+            ]);
+            return data;
+          },
           Component:AllApps
         }
     ]

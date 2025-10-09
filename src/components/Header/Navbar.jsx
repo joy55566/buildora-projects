@@ -1,9 +1,19 @@
 import React from 'react';
 import logoImg from '../../assets/logo.png';
-import { Link } from 'react-router';
+import { Link, useNavigate } from 'react-router';
 import { FaGithub } from "react-icons/fa6";
 
 const Navbar = () => {
+  const navigate = useNavigate();
+  const handleHomeClick = (e) => {
+    e.preventDefault();
+    navigate("/", { replace: false });
+  };
+  
+  const handleAppsClick = (e) => {
+    e.preventDefault();
+    navigate("/allApps", { replace: false });
+  };
     const links =<>
         <li className='font-semibold'>
           <Link to="/">Home</Link>

@@ -1,14 +1,15 @@
 import React from 'react';
 import downloadIcon from "../../assets/icon-downloads.png";
 import starIcon from "../../assets/icon-ratings.png";
+import { Link } from 'react-router';
 
 
 const App = ({app}) => {
-    console.log(app);
     return (
+        <Link to={`/appDetails/${app.id}`}>
         <div className="shadow-lg p-3 flex flex-col gap-3 justify-center bg-white rounded-[10px]">
             <img src={app.image} alt="" />
-            <h5 className="text-[#001931] font-medium text-[16px]">
+            <h5 className="text-[#001931] font-medium text-[16px] text-center">
               {app.title}
             </h5>
             <div className="flex justify-between">
@@ -20,6 +21,7 @@ const App = ({app}) => {
               </p>
             </div>
           </div>
+        </Link>
     );
 };
 

@@ -2,7 +2,7 @@ import React from "react";
 import TradingApp from "../TradingApp/TradingApp";
 import { Link } from "react-router";
 
-const TradingApps = ({ tradingApps }) => {
+const TradingApps = ({ tradingApps =[]}) => {
   return (
     <div className="gap-4 py-16 bg-[#d9d9d9]">
       <h3 className="text-[#001931] text-4xl font-bold text-center">Trending Apps</h3>
@@ -11,7 +11,7 @@ const TradingApps = ({ tradingApps }) => {
       </p>
       <div className="w-full max-w-[1200px] mx-auto">
         <div className="grid lg:grid-cols-4 grid-cols-2 gap-3 lg:gap-10 px-5 lg:px-0">
-          {tradingApps.map((app) => (
+          {Array.isArray(tradingApps) && tradingApps.map((app) => (
             <TradingApp key={app.id} app={app}></TradingApp>
           ))}
         </div>
