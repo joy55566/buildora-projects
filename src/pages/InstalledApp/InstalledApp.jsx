@@ -19,15 +19,14 @@ const InstalledApp = () => {
         toast("App Uninstalled Successfully")
     }
 
-    // Sort installed apps based on downloads
     const sortedApps = [...installed].sort((a, b) => {
         const aDownloads = Number(a.downloads);
         const bDownloads = Number(b.downloads);
         
         if (sortOrder === 'highToLow') {
-            return bDownloads - aDownloads; // Descending
+            return bDownloads - aDownloads;
         } else {
-            return aDownloads - bDownloads; // Ascending
+            return aDownloads - bDownloads;
         }
     });
     
