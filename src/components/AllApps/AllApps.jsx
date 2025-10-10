@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import { Navigate, useLoaderData, useLocation } from "react-router";
 import App from "../App/App";
 import { IoSearchOutline } from "react-icons/io5";
-import { ClipLoader } from "react-spinners";
+import { CircleLoader, ClipLoader, DotLoader, FadeLoader, MoonLoader, PuffLoader, RingLoader, RotateLoader } from "react-spinners";
 import notFountImg from "../../assets/App-Error.png";
 
 const AllApps = () => {
@@ -74,7 +74,7 @@ const AllApps = () => {
 
         {isSearching ? (
           <div className="flex justify-center items-center min-h-[400px]">
-            <ClipLoader color="#9f62f2" size={60} />
+            <RingLoader color="#9f62f2" speedMultiplier={1.8} size={200} />
           </div>
         ) : (
           <div className="max-w-[1200px] lg:mx-auto grid lg:grid-cols-4 md:grid-cols-2 grid-cols-2 gap-5 p-2 mx-2">

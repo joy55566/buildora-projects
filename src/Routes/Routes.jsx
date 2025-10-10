@@ -19,7 +19,7 @@ export const router = createBrowserRouter([
              loader: async () => {
               const [data] = await Promise.all([
                 fetch('/TradingApps.json'),
-                new Promise(resolve => setTimeout(resolve, 200))
+                new Promise(resolve => setTimeout(resolve, 700))
               ]);
               return data;
             },
@@ -31,7 +31,7 @@ export const router = createBrowserRouter([
            loader: async () => {
             const [data] = await Promise.all([
               fetch('/AllApps.json'),
-              new Promise(resolve => setTimeout(resolve, 200))
+              new Promise(resolve => setTimeout(resolve, 700))
             ]);
             return data;
           },
@@ -42,7 +42,7 @@ export const router = createBrowserRouter([
           loader: async () => {
             const [data] = await Promise.all([
               fetch('/AllApps.json'),
-              new Promise(resolve => setTimeout(resolve, 200))
+              new Promise(resolve => setTimeout(resolve, 700))
             ]);
             return data;
           },
@@ -53,7 +53,7 @@ export const router = createBrowserRouter([
           loader: async () => {
             const [data] = await Promise.all([
               fetch('/AllApps.json'),
-              new Promise(resolve => setTimeout(resolve, 200))
+              new Promise(resolve => setTimeout(resolve, 700))
             ]);
             return data;
           },
