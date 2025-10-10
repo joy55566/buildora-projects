@@ -94,7 +94,9 @@ const InstalledApp = () => {
                             <div className='flex lg:flex-row gap-2 lg:gap-5 text-[#627382] justify-center items-center'>
                                 <p className='flex flex-col lg:flex-row text-[10px] lg:text-[16px] gap-1 justify-center items-center'><img className='w-[15px] h-[15px]' src={downloadIcon} alt="" />{app.downloads}</p>
                                 <p className='flex flex-col lg:flex-row text-[10px] lg:text-[16px] gap-1 justify-center items-center'><img className='w-[15px] h-[15px]' src={starIcon} alt="" />{app.ratingAvg}</p>
-                                <p className='text-[10px] lg:text-[16px]'>{app.size}MB</p>
+                                <div>
+                                <p className='text-[10px] pt-5 lg:pt-0 lg:text-[16px]'>{app.size}MB</p>
+                                </div>
                             </div>
                         </div>
                     </div>

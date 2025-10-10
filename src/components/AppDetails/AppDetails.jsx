@@ -89,21 +89,21 @@ const AppDetails = () => {
               </span>
             </p>
           </div>
-          <div className="flex flex-col lg:flex-row lg:gap-10 gap-3 my-5">
+          <div className="flex lg:flex-row lg:gap-10 gap-3 my-5">
             <div className="flex justify-center items-center flex-col">
               <img className="w-[30px]" src={downloadIcon} alt="" />
               <p className="text-[#001931] text-[14px]">Download</p>
-              <h1 className="text-4xl font-bold">{downloads}</h1>
+              <h1 className="text-[10px] lg:text-4xl font-bold">{downloads}</h1>
             </div>
             <div className="flex justify-center items-center flex-col">
               <img className="w-[30px]" src={starIcon} alt="" />
               <p className="text-[#001931] text-[14px]">Average Ratings</p>
-              <h1 className="text-4xl font-bold">{ratingAvg}</h1>
+              <h1 className="text-[10px] lg:text-4xl font-bold">{ratingAvg}</h1>
             </div>
             <div className="flex justify-center items-center flex-col">
               <img className="w-[30px]" src={reviewIcon} alt="" />
               <p className="text-[#001931] text-[14px]">Total Reviews</p>
-              <h1 className="text-4xl font-bold">{reviews}</h1>
+              <h1 className="text-[10px] lg:text-4xl font-bold">{reviews}</h1>
             </div>
           </div>
           <div className="flex lg:justify-start justify-center items-center gap-5 mt-5">
