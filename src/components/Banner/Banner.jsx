@@ -16,7 +16,7 @@ const Banner = () => {
           Apps
         </h1>
         <p className="text-[#627382] mb-6">
-          At HERO.IO , we craft innovative apps designed to make everyday life
+          At Buildora , we craft innovative apps designed to make everyday life
           simpler, smarter, and more exciting. <br /> Our goal is to turn your
           ideas into digital experiences that truly make an impact.
         </p>

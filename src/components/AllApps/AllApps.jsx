@@ -44,7 +44,7 @@ const AllApps = () => {
   };
   const [backHome,setBackHome]=useState(false);
   if(backHome){
-    return <Navigate to="/"></Navigate>
+    return <Navigate to="/allApps"></Navigate>
   }
 
   return (

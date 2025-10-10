@@ -2,30 +2,36 @@ import React from 'react';
 import logoImg from '../../assets/logo.png';
 import { Link, NavLink} from 'react-router';
 import { FaGithub } from "react-icons/fa6";
+import { IoHomeSharp } from "react-icons/io5";
+import { IoIosAppstore } from "react-icons/io";
+import { MdInstallDesktop } from "react-icons/md";
+
 
 const Navbar = () => {
     const links =<>
         <li className='font-semibold'>
           <NavLink 
             to="/" 
-            className={({ isActive }) => isActive ? "border-b-2 border-[#632ee3] pb-1" : ""}
+            className={({ isActive }) => isActive ? "border-b-2 border-[#632ee3]" : ""}
           >
+            <IoHomeSharp />
             Home
           </NavLink>
           </li>
         <li className='font-semibold'>
           <NavLink 
             to="/allApps" 
-            className={({ isActive }) => isActive ? "border-b-2 border-[#632ee3] pb-1" : ""}
+            className={({ isActive }) => isActive ? "border-b-2 border-[#632ee3]" : ""}
           >
-            Apps
+            <IoIosAppstore />Apps
           </NavLink>
           </li>
          <li className='font-semibold'>
           <NavLink 
             to="/installation" 
-            className={({ isActive }) => isActive ? "border-b-2 border-[#632ee3] pb-1" : ""}
+            className={({ isActive }) => isActive ? "border-b-2 border-[#632ee3]" : ""}
           >
+            <MdInstallDesktop />
             Installation
           </NavLink>
           </li>
@@ -39,7 +45,7 @@ const Navbar = () => {
       </div>
       <ul
         tabIndex={0}
-        className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow text-white">
+        className="menu menu-sm dropdown-content bg-base-100 z-1 mt-3 w-52 p-2 shadow text-white">
         {links}
       </ul>
     </div>

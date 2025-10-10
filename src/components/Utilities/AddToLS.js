@@ -1,3 +1,4 @@
+
 const getStoredApp=()=>{
 
     const storedAppSTR = localStorage.getItem("installed");

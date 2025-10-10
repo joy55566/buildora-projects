@@ -10,7 +10,7 @@ const TradingApps = ({ tradingApps =[]}) => {
         Explore All Trending Apps on the Market developed by us
       </p>
       <div className="w-full max-w-[1200px] mx-auto">
-        <div className="grid lg:grid-cols-4 grid-cols-2 gap-3 lg:gap-10 px-5 lg:px-0">
+        <div className="grid lg:grid-cols-4 grid-cols-2 gap-3 lg:gap-6 px-5 lg:px-0">
           {Array.isArray(tradingApps) && tradingApps.map((app) => (
             <TradingApp key={app.id} app={app}></TradingApp>
           ))}

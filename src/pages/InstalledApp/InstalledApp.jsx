@@ -9,6 +9,8 @@ import { ToastContainer, toast } from "react-toastify";
 const InstalledApp = () => {
     const data=useLoaderData();
     const [installed,setInstalled]=useState([]);
+    const [sortOrder, setSortOrder] = useState('highToLow');
+    const [showDropdown, setShowDropdown] = useState(false);
 
     const removeFromInstalled=id=>{
         const remaining =installed.filter(app=>app.id!==id);
@@ -16,6 +18,18 @@ const InstalledApp = () => {
         removeFromLS(id);
         toast("App Uninstalled Successfully")
     }
+
+    // Sort installed apps based on downloads
+    const sortedApps = [...installed].sort((a, b) => {
+        const aDownloads = Number(a.downloads);
+        const bDownloads = Number(b.downloads);
+        
+        if (sortOrder === 'highToLow') {
+            return bDownloads - aDownloads; // Descending
+        } else {
+            return aDownloads - bDownloads; // Ascending
+        }
+    });
     
     useEffect(()=>{
         const storedAppData =getStoredApp();
@@ -35,11 +49,45 @@ const InstalledApp = () => {
           <p className="text-[#001931] text-2xl font-semibold">
             ({installed.length}) Apps Found
           </p>
-          <p className='flex py-2 px-2 border border-[#00000036] text-[#627382] rounded-md'>Short by Date<FaCaretDown className='size-6 text-[#627382]'/></p>
+          <div className='relative'>
+            <button 
+              onClick={() => setShowDropdown(!showDropdown)}
+              className='flex py-2 px-3 border border-[#00000036] text-[#627382] rounded-md items-center gap-2 hover:bg-gray-50'
+            >
+              {sortOrder === 'highToLow' ? 'High to Low' : 'Low to High'}
+              <FaCaretDown className='size-6 text-[#627382]'/>
+            </button>
+            {showDropdown && (
+              <div className='absolute right-0 mt-2 w-48 bg-white border border-[#00000036] rounded-md shadow-lg z-10'>
+                <button
+                  onClick={() => {
+                    setSortOrder('highToLow');
+                    setShowDropdown(false);
+                  }}
+                  className={`w-full text-left px-4 py-2 hover:bg-gray-100 ${
+                    sortOrder === 'highToLow' ? 'bg-gray-100 font-semibold' : ''
+                  }`}
+                >
+                  High to Low
+                </button>
+                <button
+                  onClick={() => {
+                    setSortOrder('lowToHigh');
+                    setShowDropdown(false);
+                  }}
+                  className={`w-full text-left px-4 py-2 hover:bg-gray-100 ${
+                    sortOrder === 'lowToHigh' ? 'bg-gray-100 font-semibold' : ''
+                  }`}
+                >
+                  Low to High
+                </button>
+              </div>
+            )}
+          </div>
           </div>
           <div className='max-w-[1200px] mx-auto px-3 space-y-5'>
           {
-                installed.map(app=><div key={app.id} className='flex bg-white rounded-[10px] justify-between text-black mt-10'>
+                sortedApps.map(app=><div key={app.id} className='flex bg-white rounded-[10px] justify-between text-black mt-10'>
                     <div className='flex gap-5 items-center'>
                         <img src={app.image} alt="" />
                         <div className='flex flex-col gap-3'>
